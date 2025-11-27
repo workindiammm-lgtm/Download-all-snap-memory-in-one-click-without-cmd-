@@ -1,0 +1,1 @@
+# Download-all-snap-memory-in-one-click-without-cmd-
